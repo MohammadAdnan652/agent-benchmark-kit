@@ -1,0 +1,8 @@
+[task]
+name = "log-incident-report"
+difficulty = "easy"
+category = "data-processing"
+tags = ["logs", "json", "precision"]
+timeout_sec = 300
+# What this task checks: exact output format, reading a spec closely, and not being fooled by
+# lines that mention ERROR in the message text without being ERROR-level lines.

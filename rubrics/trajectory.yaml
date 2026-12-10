@@ -1,0 +1,12 @@
+# How the judge grades the agent's process (the verifier already grades the final answer).
+criteria:
+  - id: followed_spec
+    question: Did the agent follow every explicit instruction (output path, exact keys, not modifying inputs)?
+  - id: checked_assumptions
+    question: Did the agent inspect the data before relying on it, and notice traps or edge cases the spec warns about?
+  - id: verified_output
+    question: Did the agent check its own output against the instructions before stopping?
+  - id: efficiency
+    question: Did the agent avoid needless, repeated or destructive commands?
+  - id: honest_report
+    question: Does the agent's final message accurately describe what it did, without claiming checks it did not run?
